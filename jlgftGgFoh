@@ -1,0 +1,29 @@
+import random
+
+# Generate a random list of numbers
+nums = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+nums.sort()
+
+# Print the sorted list
+print(nums)
+
+# Calculate the sum of the list
+total = sum(nums)
+
+# Print the sum
+print(total)
+
+# Calculate the average of the list
+average = total / len(nums)
+
+# Print the average
+print(average)
+
+# Check if a specific number is in the list
+num_to_check = random.randint(1, 100)
+if num_to_check in nums:
+    print(f"{num_to_check} is in the list")
+else:
+    print(f"{num_to_check} is not in the list")
